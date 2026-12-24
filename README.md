@@ -45,10 +45,10 @@ The extension also inspects captured screenshots locally before preparing them f
 
 ## Choose a model
 
-| Connection | Options | What you need |
-| --- | --- | --- |
-| Local | Ollama or LM Studio | A running server and the model ID it exposes |
-| Cloud | Gemini, OpenAI, OpenRouter or a compatible HTTPS endpoint | A model ID and the provider’s API key |
+| Mode | Setup |
+| --- | --- |
+| Local | Start Ollama or LM Studio and select the model ID your server exposes. |
+| Cloud | Choose Gemini, OpenAI, OpenRouter or a compatible HTTPS endpoint. Enter the provider’s API key and model ID. |
 
 Screenshot understanding requires a vision-capable model. Browser actions require tool calling. You can check the [setup FAQ](https://agentx-itsyouradi.netlify.app/#faq) before choosing a provider.
 
