@@ -1,18 +1,18 @@
 ![agentX — AI in the Chrome side panel](screenshots/banner.png)
 
 <p align="center">
-  <strong><a href="https://agentx-itsyouradi.netlify.app/">Explore agentX</a></strong> &nbsp; · &nbsp;
-  <a href="https://agentx-itsyouradi.netlify.app/assets/showcase.mp4">Watch the 68-second tour</a> &nbsp; · &nbsp;
-  <a href="https://agentx-itsyouradi.netlify.app/#privacy">Try the privacy preview</a>
+  <strong><a href="https://agentx-itsyouradi.pages.dev/">Explore agentX</a></strong> &nbsp; · &nbsp;
+  <a href="https://agentx-itsyouradi.pages.dev/assets/showcase.mp4">Watch the 68-second tour</a> &nbsp; · &nbsp;
+  <a href="https://agentx-itsyouradi.pages.dev/#privacy">Try the privacy preview</a>
 </p>
 
 **agentX** is a Chrome extension for working with the page you have open. Ask a question about a long article, move to the next page of results or investigate a layout problem from the same side panel. Choose a cloud provider or connect a model running on your computer.
 
-[![The agentX product site with its fox mascot, demo and supported model providers](screenshots/overview.png)](https://agentx-itsyouradi.netlify.app/)
+[![The agentX product site with its fox mascot, demo and supported model providers](screenshots/overview.png)](https://agentx-itsyouradi.pages.dev/)
 
 ## Three modes
 
-The [interactive examples](https://agentx-itsyouradi.netlify.app/#features) illustrate what each mode does. Select an image for a larger view.
+The [interactive examples](https://agentx-itsyouradi.pages.dev/#features) illustrate what each mode does. Select an image for a larger view.
 
 <table>
 <tr><th width="33%">Ask</th><th width="33%">Act</th><th width="33%">Dev</th></tr>
@@ -50,19 +50,19 @@ The extension also inspects captured screenshots locally before preparing them f
 | Local | Start Ollama or LM Studio and select the model ID your server exposes. |
 | Cloud | Choose Gemini, OpenAI, OpenRouter or a compatible HTTPS endpoint. Enter the provider’s API key and model ID. |
 
-Screenshot understanding requires a vision-capable model. Browser actions require tool calling. You can check the [setup FAQ](https://agentx-itsyouradi.netlify.app/#faq) before choosing a provider.
+Screenshot understanding requires a vision-capable model. Browser actions require tool calling. You can check the [setup FAQ](https://agentx-itsyouradi.pages.dev/#faq) before choosing a provider.
 
 ## Watch the walkthrough
 
-[Play the full video](https://agentx-itsyouradi.netlify.app/#demo) or jump to a chapter.
+[Play the full video](https://agentx-itsyouradi.pages.dev/#demo) or jump to a chapter.
 
 | Time | Chapter |
 | --- | --- |
-| [00:06](https://agentx-itsyouradi.netlify.app/assets/showcase.mp4#t=6.5) | Open the Chrome side panel |
-| [00:15](https://agentx-itsyouradi.netlify.app/assets/showcase.mp4#t=15) | Compare Ask, Act and Dev |
-| [00:29](https://agentx-itsyouradi.netlify.app/assets/showcase.mp4#t=29) | Follow the local text filter |
-| [00:44](https://agentx-itsyouradi.netlify.app/assets/showcase.mp4#t=44) | See how screenshot masking works |
-| [00:53](https://agentx-itsyouradi.netlify.app/assets/showcase.mp4#t=53) | Compare local and cloud connections |
+| [00:06](https://agentx-itsyouradi.pages.dev/assets/showcase.mp4#t=6.5) | Open the Chrome side panel |
+| [00:15](https://agentx-itsyouradi.pages.dev/assets/showcase.mp4#t=15) | Compare Ask, Act and Dev |
+| [00:29](https://agentx-itsyouradi.pages.dev/assets/showcase.mp4#t=29) | Follow the local text filter |
+| [00:44](https://agentx-itsyouradi.pages.dev/assets/showcase.mp4#t=44) | See how screenshot masking works |
+| [00:53](https://agentx-itsyouradi.pages.dev/assets/showcase.mp4#t=53) | Compare local and cloud connections |
 
 <details>
 <summary><strong>View the product website on a phone</strong></summary>
@@ -75,6 +75,6 @@ This is the mobile view of the product website. The extension runs in desktop Ch
 
 ## Availability
 
-The website, video and screenshots are public. Installing the extension requires access to the private source repository. Authorized users can open **Get AgentX** on the [product website](https://agentx-itsyouradi.netlify.app/), extract the archive, then choose **Load unpacked** in Chrome’s extension developer mode and select the extracted Chrome extension folder.
+The website, video and screenshots are public. Installing the extension requires access to the private source repository. Authorized users can open **Get AgentX** on the [product website](https://agentx-itsyouradi.pages.dev/), extract the archive, then choose **Load unpacked** in Chrome’s extension developer mode and select the extracted Chrome extension folder.
 
 Video music by [Sascha Ende](https://ende.app/en), *Happy Beats / Business Moves Vol. 12*, trimmed and faded under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sound effects by [Kenney](https://kenney.nl/), CC0.
